@@ -1,0 +1,12 @@
+10 to 7 => find no of bits need to be flipped 
+
+10 => 1010
+7 =>  0111
+      1101
+
+ans => 3
+
+
+0011
+0100  
+0111
